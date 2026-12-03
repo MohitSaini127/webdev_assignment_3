@@ -1,0 +1,199 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Header */
+header {
+    background-color: #0750b5;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Sections */
+section {
+    padding: 30px 5%;
+}
+
+section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Hero Section */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 50vh;
+    gap: 20px;
+}
+
+.hero-text {
+    animation: fadeIn 1.5s;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    color: tomato;
+    margin: 10px 0;
+    animation: colorChange 3s infinite alternate;
+}
+
+.hero-text p {
+    font-size: 16px;
+}
+
+.profile-image {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* About Section */
+#about p {
+    line-height: 1.6;
+}
+
+/* Skills Section */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skill-card {
+    background-color: #0750b5;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+
+.skill-card h3 {
+    margin: 0;
+}
+
+.skill-card p {
+    margin: 5px 0 0;
+}
+
+/* Projects Section */
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+
+
+.project-card a {
+    color: #0750b5;
+}
+
+/* Contact Form */
+form {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    padding: 10px;
+    background-color: #0750b5;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #0750b5;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Back to Top */
+.back-to-top {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    padding: 10px;
+    background-color: #0750b5;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
